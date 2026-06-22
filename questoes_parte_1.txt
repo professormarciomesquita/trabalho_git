@@ -1,0 +1,23 @@
+Conceitos básicos
+1 - O que é Git?
+2 - Qual a diferença entre Git e GitHub?
+3 - O que é um repositório?
+4 - O que significa controle de versão?
+5 - Para que serve o comando git init?
+6 - O que faz o comando git clone?
+7 - Qual a diferença entre um repositório local e remoto?
+8 - O que é um commit?
+9 - O que é a área de staging (index)?
+10 - Como verificar o status dos arquivos usando Git?
+
+Comandos essenciais
+1 - Qual a função do comando git add?
+2 - O que faz o comando git commit?
+3 - Como visualizar o histórico de commits?
+4 - Qual a diferença entre git fetch e git pull?
+5 - O que acontece quando executamos git push?
+6 - Como desfazer alterações não commitadas?
+7 - Como remover um arquivo do controle de versão?
+8 - Como criar uma nova branch?
+9 - Como trocar de branch?
+10 - Como excluir uma branch?
